@@ -1,0 +1,1 @@
+I worked on this project alone and all of the code in the project is of my own original design.
