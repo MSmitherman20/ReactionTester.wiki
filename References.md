@@ -1,0 +1,1 @@
+Shout out to Ross and Akhil for all their encouragement in the lab. They are the OG's, day ones, and smart students.
